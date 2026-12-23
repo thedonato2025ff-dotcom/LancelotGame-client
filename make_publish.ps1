@@ -22,8 +22,11 @@ $includeDirs = @(
 $rootExt = @("*.dll","*.exe","*.cfg","*.txt","*.ico","*.bat","*.ps1","*.vdf","*.res")
 $excludeName = @("*.argbak","*.lgpatchbak","*.dmp","*.log")
 
-if (Test-Path $Out) { Remove-Item $Out -Recurse -Force }
-New-Item -ItemType Directory -Path "$Out\files" -Force | Out-Null
+# Limpiar SOLO files/ y version.json (NUNCA .git ni los archivos de raiz)
+$filesDir = Join-Path $Out "files"
+if (Test-Path $filesDir) { Remove-Item $filesDir -Recurse -Force }
+if (Test-Path (Join-Path $Out "version.json")) { Remove-Item (Join-Path $Out "version.json") -Force }
+New-Item -ItemType Directory -Path $filesDir -Force | Out-Null
 
 $files = @()
 foreach ($d in $includeDirs) {
