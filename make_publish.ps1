@@ -20,6 +20,7 @@ $includeDirs = @(
     "cstrike\addons\amxmodx\configs"
 )
 $rootExt = @("*.dll","*.exe","*.cfg","*.txt","*.ico","*.bat","*.ps1","*.vdf","*.res")
+$gameRootExt = @("*.cfg","*.txt","*.vdf","*.res")
 $excludeName = @("*.argbak","*.lgpatchbak","*.dmp","*.log")
 
 # Limpiar SOLO files/ y version.json (NUNCA .git ni los archivos de raiz)
@@ -34,6 +35,10 @@ foreach ($d in $includeDirs) {
     if (Test-Path $p) { $files += Get-ChildItem $p -Recurse -File -ErrorAction SilentlyContinue }
 }
 foreach ($e in $rootExt) { $files += Get-ChildItem $Client -File -Filter $e -ErrorAction SilentlyContinue }
+# configs en la RAIZ de cstrike/ y valve/ (config.cfg, config_default.cfg, etc.)
+foreach ($g in @("cstrike","valve")) {
+    foreach ($e in $gameRootExt) { $files += Get-ChildItem (Join-Path $Client $g) -File -Filter $e -ErrorAction SilentlyContinue }
+}
 
 # filtro de excluidos
 $files = $files | Where-Object {

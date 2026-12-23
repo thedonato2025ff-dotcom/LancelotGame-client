@@ -1,0 +1,220 @@
+"1" "#CmdMenu_AMX"
+{
+	"1" "#CmdMenu_AMX_Admin"	"amxmodmenu"
+	"2" "#CmdMenu_AMX_Slap"		"amx_slapmenu"
+	"3" "#CmdMenu_AMX_Kick"		"amx_kickmenu"
+	"4" "#CmdMenu_AMX_Ban"		"amx_banmenu"
+}
+
+"2" "#CmdMenu_Options"
+{
+	"1" "#CmdMenu_Weapon"
+	{
+		"1" "#CmdMenu_WeaponRight"	"cl_righthand 1"
+		"2" "#CmdMenu_WeaponLeft"	"cl_righthand 0"
+		"3" "#Cstrike_Versa_Handed"	"cl_righthand -1"
+		"4" "#Cstrike_Cross_Handed"	"cl_righthand -2"
+		TOGGLE "true" "4" "#CmdMenu_WeaponAutoSwitch" "cl_autowepswitch"
+	}
+
+	"2" "#CmdMenu_Xhair"
+	{
+		"1" "#CmdMenu_XhairSize"
+		{
+			"1" "#CmdMenu_XhairAuto"	"cl_crosshairscale 0"
+			"2" "#CmdMenu_XhairLarge"	"cl_crosshairscale 3"
+			"3" "#CmdMenu_XhairMedium"	"cl_crosshairscale 2"
+			"4" "#CmdMenu_XhairSmall"	"cl_crosshairscale 1"
+		}
+
+		TOGGLE "true" "2" "#CmdMenu_XhairOpacity"	"cl_crosshairusealpha"
+		TOGGLE "true" "3" "#CmdMenu_XhairDynamic"	"cl_dynamiccrosshair"
+
+		"4" "#CmdMenu_XhairRandomColor"			"adjust_crosshair"
+	}
+
+	"3" "#CmdMenu_Radar"
+	{
+		"1" "#CmdMenu_RadarStatus"
+		{
+			"1" "#CmdMenu_ItemOn"		"drawradar"
+			"2" "#CmdMenu_ItemOff"		"hideradar"
+		}
+
+		"2" "#CmdMenu_RadarMode"
+		{
+			"1" "#CmdMenu_RadarModeStandard"	"hud_radar 0"
+			"2" "#CmdMenu_RadarModeAdvanced"	"hud_radar 1"
+		}
+
+		TOGGLE "true" "3" "#CmdMenu_RadarOpacity"	"cl_radartype"
+	}
+
+	"4" "#CmdMenu_BuyMenuType"
+	{
+		"1" "#CmdMenu_BuyMenuTypeVGUI"		"vgui_menus 1"
+		"2" "#CmdMenu_BuyMenuTypeClassic"	"vgui_menus 0"
+	}
+
+	TOGGLE "true" "5" "#CmdMenu_Weather" "cl_weather"
+	TOGGLE "true" "6" "#CmdMenu_CenterPlayerID" "hud_centerid"
+}
+
+"3" "#CmdMenu_BotMenu"
+{
+	"1" "#CmdMenu_BotAdd"
+	{
+		"1" "#CmdMenu_BotAddOne"	"bot_add"
+
+		"2" "#CmdMenu_BotAddTeam"
+		{
+			"1" "Terrorist"			"bot_add_t"
+			"2" "Counter-terrorist"	"bot_add_ct"
+		}
+
+		"3" "#Cstrike_Bot_NumberOfBots"
+		{
+			"1" "5x5"		"bot_quota 9"
+			"2" "6x6"		"bot_quota 11"
+			"3" "7x7"		"bot_quota 13"
+			"4" "8x8"		"bot_quota 15"
+			"5" "9x9"		"bot_quota 17"
+			"6" "10x10"		"bot_quota 19"
+		}
+
+		"4" "#Cstrike_Bot_Difficulty"
+		{
+			"1" "#Cstrike_Bot_Difficulty0"	"bot_difficulty 0"
+			"2" "#Cstrike_Bot_Difficulty1"	"bot_difficulty 1"
+			"3" "#Cstrike_Bot_Difficulty2"	"bot_difficulty 2"
+			"5" "#Cstrike_Bot_Difficulty3"	"bot_difficulty 3"
+		}
+	}
+
+	"2" "#CStrike_Bot_JoinTeam"
+	{
+		"1" "Terrorist"					"bot_join_team t"
+		"2" "Counter-terrorist"			"bot_join_team ct"
+		"3" "#CmdMenu_BotAnyTeam"	"bot_join_team any"
+	}
+
+	"3" "#CmdMenu_BotUseWeapon"
+	{
+		"1" "#CmdMenu_BotUseWeaponKnife"	"bot_knives_only"
+		"2" "#CStrike_Bot_UsePistols"			"bot_pistols_only"
+		"3" "#CStrike_Bot_UseSniper"			"bot_snipers_only"
+		"4" "#CmdMenu_BotUseWeaponAll"		"bot_all_weapons"
+	}
+
+	"4" "#CmdMenu_BotChat"
+	{
+		"1" "#CmdMenu_ItemOff"			"bot_chatter off"
+		"2" "#CmdMenu_BotChatRadio"		"bot_chatter radio"
+		"3" "#CmdMenu_BotChatMin"		"bot_chatter minimal"
+		"4" "#CmdMenu_BotChatNormal"	"bot_chatter normal"
+	}
+
+	"5" "#CmdMenu_BotOther"
+	{
+		"1" "#CmdMenu_BotOtherKill"		"bot_kill"
+		"2" "#CmdMenu_BotOtherKick"		"bot_kick"
+		"3" "#CmdMenu_BotOtherAnalyze"	"bot_nav_zdraw 1,3;bot_add;bot_nav_analyze"
+	}
+}
+
+"4" "#CmdMenu_Misc"
+{
+	"1" "#CmdMenu_MiscGraph"
+	{
+		"1" "#CmdMenu_MiscGraphType"
+		{
+			"1" "#CmdMenu_MiscGraphTypeNormal"	"net_graph 3"
+			"2" "#CmdMenu_MiscGraphTypeUser"	"net_graph 1"
+			"3" "#CmdMenu_MiscGraphTypeExpert"	"net_graph 2"
+			"4" "#CmdMenu_ItemOff"				"net_graph 0"
+		}
+
+		"2" "#CmdMenu_MiscGraphPos"
+		{
+			"1" "#CmdMenu_MiscGraphLeft"		"net_graphpos 3"
+			"2" "#CmdMenu_MiscGraphRight"		"net_graphpos 1"
+			"3" "#CmdMenu_MiscGraphMiddle"		"net_graphpos 2"
+		}
+
+		TOGGLE "true" "3" "#CmdMenu_MiscGraphLarge" "net_graphproportionalfont"
+	}
+
+	"2" "#CmdMenu_MiscAudio"
+	{
+		"1" "#CmdMenu_MiscAudioVolume"
+		{
+			"1" "#CmdMenu_MiscAudioVolumeMax"		"volume 2"
+			"2" "#CmdMenu_MiscAudioVolumeLoud"		"volume 1.60"
+			"3" "#CmdMenu_MiscAudioVolumeNormal"	"volume 1.12"
+			"4" "#CmdMenu_MiscAudioVolumeMedium"	"volume 0.9"
+			"5" "#CmdMenu_MiscAudioVolumeMinimum"	"volume 0.35"
+			"6" "#CmdMenu_MiscAudioVolumeSilent"	"volume 0"
+		}
+
+		TOGGLE "true" "2" "#CmdMenu_MiscAudioVoice"			"voice_enable"
+		TOGGLE "true" "3" "#CmdMenu_MiscAudioMuteNofocus"	"snd_mute_losefocus"
+	}
+
+	"3" "#CmdMenu_MiscSystem"
+	{
+		TOGGLE "true" "1" "#CmdMenu_MiscSystemIconFlash"	"ui_taskbar_iconflash"
+		TOGGLE "true" "2" "#CmdMenu_MiscSystemBringOnEvent"	"ui_window_bringfront_on_event"
+		TOGGLE "true" "3" "#CmdMenu_MiscSystemSoundOnEvent"	"ui_window_sound_on_event"
+	}
+
+	TOGGLE "true" "4" "#CmdMenu_MiscFPS" "cl_showfps"
+
+	"5" "#CmdMenu_MiscStatus"	"toggleconsole; status"
+	"6" "#CmdMenu_MiscRetry"	"retry"
+}
+
+"5" "#CmdMenu_Demo"
+{
+	"1" "#CmdMenu_DemoStartRecord"		"record Demo"
+	"2" "#CmdMenu_DemoStopRecord"		"stop"
+	"3" "#CmdMenu_DemoPlay"				"viewdemo Demo"
+	"4" "#CmdMenu_DemoUserStartRecord"	"messagemode record"
+}
+
+
+"6" "Rendimiento"
+{
+	"1" "Calidad"	"exec perfiles/rendimiento_calidad.cfg"
+	"2" "Balanceado"	"exec perfiles/rendimiento_balanceado.cfg"
+	"3" "Competitivo"	"exec perfiles/rendimiento_competitivo.cfg"
+	"4" "Potato"	"exec perfiles/rendimiento_potato.cfg"
+	"5" "Restaurar fabrica"	"exec perfiles/restaurar_fabrica.cfg"
+}
+
+"7" "Red"
+{
+	"1" "Fibra / Cable"	"exec perfiles/red_fibra.cfg"
+	"2" "Wi-Fi"	"exec perfiles/red_wifi.cfg"
+	"3" "4G / Ping alto"	"exec perfiles/red_4g.cfg"
+}
+
+"8" "Vision y velocimetro"
+{
+	"1" "Campo de vision (FOV)"
+	{
+		"1" "FOV 90 (normal)"	"default_fov 90"
+		"2" "FOV 100"	"default_fov 100"
+		"3" "FOV 110"	"default_fov 110"
+		"4" "FOV 120"	"default_fov 120"
+		"5" "FOV 130"	"default_fov 130"
+		"6" "FOV 140"	"default_fov 140"
+		"7" "FOV 150 (maximo)"	"default_fov 150"
+	}
+	"2" "Velocimetro"
+	{
+		"1" "Activar"	"hud_speedometer 1"
+		"2" "Apagar"	"hud_speedometer 0"
+		"3" "Mantener velocidad al saltar (si)"	"hud_speedometer_stayjump 1"
+		"4" "Mantener velocidad al saltar (no)"	"hud_speedometer_stayjump 0"
+	}
+}

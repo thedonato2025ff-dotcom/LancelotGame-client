@@ -1,8 +1,8 @@
 {
     "product":  "Lancelot Games Client",
     "version":  "1.1.0",
-    "generated":  "2026-12-23 20:26:19",
-    "fileCount":  329,
+    "generated":  "2026-12-23 20:37:33",
+    "fileCount":  369,
     "files":  [
                   {
                       "path":  "!Probar Lancelot Client.bat",
@@ -150,6 +150,56 @@
                       "sha256":  "f1e0c201f9e8cd307bf651f8c62c3f7e93b28e2b157f4a7b8d2336a2bb1e7d6d"
                   },
                   {
+                      "path":  "cstrike/autobuy.txt",
+                      "size":  2108,
+                      "sha256":  "bc167758d54b394bf5ef66413223469e670c5ddea9389d4c464ca8e8431a89cc"
+                  },
+                  {
+                      "path":  "cstrike/commandmenu.txt",
+                      "size":  6019,
+                      "sha256":  "4a057453102c6aee118b858b274711a8c2684718f9de2398f5a3a3fd260b4659"
+                  },
+                  {
+                      "path":  "cstrike/config.cfg",
+                      "size":  9590,
+                      "sha256":  "cb92fba31ae1e85cd22a5d189037ed7ce8ff928236b6b682d15b9b3080ba89e5"
+                  },
+                  {
+                      "path":  "cstrike/config_default.cfg",
+                      "size":  1631,
+                      "sha256":  "3c5878995ac266de4bcd907fe9401f36d51af1985782be016b83be6a15c9bcd9"
+                  },
+                  {
+                      "path":  "cstrike/convar_whitelist.cfg",
+                      "size":  1124,
+                      "sha256":  "a6e3499f577739f02c074f4d388fe6d527db5b0070c0d5e5856de2894ce0fc00"
+                  },
+                  {
+                      "path":  "cstrike/demos_f10.cfg",
+                      "size":  212,
+                      "sha256":  "5122561cc104cb86641b613029a2e9ef3936951cae6c2b66daa2c6929cb6093d"
+                  },
+                  {
+                      "path":  "cstrike/game.cfg",
+                      "size":  18560,
+                      "sha256":  "cc0e01a211b5621209de77f8d69c148d871d33b586d9304895ceb20afe14af0b"
+                  },
+                  {
+                      "path":  "cstrike/game_init.cfg",
+                      "size":  543,
+                      "sha256":  "07d4708d02c78871a6f610e20132fb80dc38683251fbed50a30f9f9fa5157fe7"
+                  },
+                  {
+                      "path":  "cstrike/GameServerConfig.vdf",
+                      "size":  1777,
+                      "sha256":  "b578d57a1b373ccae6f5c3a300df555a795565196c085a6b15e572934947d2a3"
+                  },
+                  {
+                      "path":  "cstrike/listenserver.cfg",
+                      "size":  431,
+                      "sha256":  "1c28a83831dd631d0f14d2489b37861c9cd607f44fa28d3b03f7820e968b55eb"
+                  },
+                  {
                       "path":  "cstrike/logos/argentum.bmp",
                       "size":  10294,
                       "sha256":  "6ccaf04c29006bf9ef77a732e5337fe287254590c1f33dde93a5d398fe069082"
@@ -163,6 +213,11 @@
                       "path":  "cstrike/logos/remapped.bmp",
                       "size":  5176,
                       "sha256":  "2a9a709c4db8e32f8eb094fbf4787ceec320d922d07386baa931f3d3b6f76476"
+                  },
+                  {
+                      "path":  "cstrike/mapcycle.txt",
+                      "size":  183,
+                      "sha256":  "3991697f8dda327bf102c536551305f0e687452afdc2c668a6e088973eceab54"
                   },
                   {
                       "path":  "cstrike/media/gamestartup.mp3",
@@ -208,6 +263,16 @@
                       "path":  "cstrike/perfiles/restaurar_fabrica.cfg",
                       "size":  319,
                       "sha256":  "f7e3c2188c8cddac320f9d24be890351b4f0033ca261fba1e0a925226e485ab8"
+                  },
+                  {
+                      "path":  "cstrike/readme.txt",
+                      "size":  29433,
+                      "sha256":  "1648ffbf6a787aff980ce93eab77b88d1706934e13664755ca2c4a70e627a99a"
+                  },
+                  {
+                      "path":  "cstrike/rebuy.txt",
+                      "size":  1550,
+                      "sha256":  "288d3b2bf47936a76e22b65e3ea14f3079b1ea2d7ca0ed9e124bbc874e5b1f27"
                   },
                   {
                       "path":  "cstrike/resource/background/1280_1_a_loading.tga",
@@ -593,6 +658,36 @@
                       "path":  "cstrike/resource/UI/TutorTextWindow.res",
                       "size":  2250,
                       "sha256":  "f3977ac6a6f6ad136ba176db0b43bbcd7dfe8dde858d383ef3a1382a3326a7b8"
+                  },
+                  {
+                      "path":  "cstrike/server.cfg",
+                      "size":  465,
+                      "sha256":  "fe5bc243e1aa1d033aa019720aa2b96a498dd7e6d4a4182a8b57373d48a3210e"
+                  },
+                  {
+                      "path":  "cstrike/spectatormenu.txt",
+                      "size":  1176,
+                      "sha256":  "de094959dc03845d786fd195421dad1d1734aa7c75dc409a50cdbb0e74183890"
+                  },
+                  {
+                      "path":  "cstrike/spectcammenu.txt",
+                      "size":  755,
+                      "sha256":  "8f8995949e750c2e0a36ef314d3c82a1695c55293442e75254146b48ee11c223"
+                  },
+                  {
+                      "path":  "cstrike/steam_appid.txt",
+                      "size":  2,
+                      "sha256":  "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+                  },
+                  {
+                      "path":  "cstrike/titles.txt",
+                      "size":  25239,
+                      "sha256":  "129ebeeb99a378e5a84c8332160570d91570d42caa46b834167d37a70ec0fa7b"
+                  },
+                  {
+                      "path":  "cstrike/tutordata.txt",
+                      "size":  27923,
+                      "sha256":  "d1ce3bf2f9789a0c9dfac7107993b2a913f36548f9c5b6a1fd402a02dd4d1b97"
                   },
                   {
                       "path":  "DemoPlayer.dll",
@@ -1460,6 +1555,71 @@
                       "sha256":  "71b92f4892f78485a8eecb31c8cbcefef0578994d30067792ea2376c820d044a"
                   },
                   {
+                      "path":  "valve/1024_textscheme.txt",
+                      "size":  1300,
+                      "sha256":  "43301d1d18e8de8f1b36a02015eb39fc8fc362b79d7d5d6ee0ff2805cfadf6f8"
+                  },
+                  {
+                      "path":  "valve/1152_textscheme.txt",
+                      "size":  1312,
+                      "sha256":  "b07191050cb235ff03e57ad1e775fd802433e6e60613d07f6fe1104620bb3509"
+                  },
+                  {
+                      "path":  "valve/1280_textscheme.txt",
+                      "size":  1300,
+                      "sha256":  "9c11de3d4673ab3ccc9e707a6af2bc4b185794700b382bde5e2af5af0ddca7f5"
+                  },
+                  {
+                      "path":  "valve/1600_textscheme.txt",
+                      "size":  1301,
+                      "sha256":  "5494a96ebeee45370e060d814a2ff604670f46506956075ff6acd99806756523"
+                  },
+                  {
+                      "path":  "valve/640_textscheme.txt",
+                      "size":  2089,
+                      "sha256":  "7700b92fc12e4e8883c6d488e804ad3e51ef3f9651e675982120b0f256ce8c4b"
+                  },
+                  {
+                      "path":  "valve/800_textscheme.txt",
+                      "size":  1300,
+                      "sha256":  "01f7ae3ed0a116732291b312cd0e3d32e22418664bcbd0b2f741dc55ef043e5e"
+                  },
+                  {
+                      "path":  "valve/autoexec.cfg",
+                      "size":  19,
+                      "sha256":  "3ccd896d8c4d0937c94ff4c8e019bdcabd26edaa9fe83d7f5677f7b22e8963bf"
+                  },
+                  {
+                      "path":  "valve/config.cfg",
+                      "size":  5570,
+                      "sha256":  "5e739239e0d1d623cfeb2b0f94ac4876730fd352ccbd71c9653e55967a849a36"
+                  },
+                  {
+                      "path":  "valve/credits.txt",
+                      "size":  549,
+                      "sha256":  "892b7c44867c08fbf1f0b257e9a77773e359404b7bcaefc4b4201c768e5bc74a"
+                  },
+                  {
+                      "path":  "valve/default.cfg",
+                      "size":  1905,
+                      "sha256":  "b625391874c7beca74b9d2f643dfbc5343062bd52c7d5c8780289fee2072666b"
+                  },
+                  {
+                      "path":  "valve/GameServerConfig.vdf",
+                      "size":  566,
+                      "sha256":  "e03a0056fb1bcaa438d8f1138d8c95ef08828dbbbde41df192a1b1f2850d7c24"
+                  },
+                  {
+                      "path":  "valve/language.cfg",
+                      "size":  13,
+                      "sha256":  "6db675ec7689b119ab9550f4bcc732ff8ca80f29743dd41228b25849514385d7"
+                  },
+                  {
+                      "path":  "valve/listenserver.cfg",
+                      "size":  821,
+                      "sha256":  "7eb23ce79abe1d7ce0fe1e049c331dd542b45679249577f850aff007068279f4"
+                  },
+                  {
                       "path":  "valve/logos/8ball1.bmp",
                       "size":  5176,
                       "sha256":  "9f5a3aa0b49609b6461593f2d1af0e7deb6e2c6883a114487a96c7b61b0fced8"
@@ -1613,6 +1773,46 @@
                       "path":  "valve/logos/v_1.bmp",
                       "size":  5176,
                       "sha256":  "81cf60e1eed45acb0160374a78f0398e5005e5328e071b4692dcfdbd3175a65b"
+                  },
+                  {
+                      "path":  "valve/mapcycle.txt",
+                      "size":  68,
+                      "sha256":  "efce3f5735ffb05ccf493c980bd61b774e43ce37ec12c0402d43400e07a6743e"
+                  },
+                  {
+                      "path":  "valve/server.cfg",
+                      "size":  469,
+                      "sha256":  "5c527a1459f942141bc59a5d4a11f504bcb5ed72802d5eed21e9ac5cd3089e88"
+                  },
+                  {
+                      "path":  "valve/skill.cfg",
+                      "size":  7278,
+                      "sha256":  "94df0100e25a0ec7a81b58f4e1207a652ae612851ff9923f31f73a91415b6567"
+                  },
+                  {
+                      "path":  "valve/spectatormenu.txt",
+                      "size":  1068,
+                      "sha256":  "8825101f2ecf4f7bb04e2266c25c0b88aca0d92f13292e45bce449d23425e2c8"
+                  },
+                  {
+                      "path":  "valve/spectcammenu.txt",
+                      "size":  757,
+                      "sha256":  "169d73fb88fbe99e38d036ca9b0f039b757d11f9a73cf6b49be1460999de6a52"
+                  },
+                  {
+                      "path":  "valve/steam_appid.txt",
+                      "size":  2,
+                      "sha256":  "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a"
+                  },
+                  {
+                      "path":  "valve/titles.txt",
+                      "size":  11744,
+                      "sha256":  "094e6e356191eec21d0d2b8c343a9ea0ebb3a1c2c5f7eee79a6c1f2f061dfa9a"
+                  },
+                  {
+                      "path":  "valve/violence.cfg",
+                      "size":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
                   },
                   {
                       "path":  "Verificar_Lancelot.bat",
