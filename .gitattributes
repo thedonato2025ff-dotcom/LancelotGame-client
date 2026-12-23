@@ -1,0 +1,3 @@
+# El actualizador verifica SHA-256: git NO debe tocar ni una coma.
+# Guardar todos los archivos tal cual, sin convertir fin de linea.
+* -text
